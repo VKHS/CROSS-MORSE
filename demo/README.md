@@ -71,7 +71,7 @@ as a declared fixture routed to its benchmark (`dataset: synthetic`,
 6. [demo-publish.yml](../.github/workflows/demo-publish.yml) adds those graphs' artifacts to the main
    map ([merge_maps.py](merge_maps.py)), packs every artifact on its own
    ([pack_each.py](pack_each.py), `scripts/paper_artifacts.py pack --demo`), publishes the release
-   `demo-artifacts` (`publish --demo`), rebuilds every display from the release (`make demo-paper`),
+   `demo-artifacts` (`publish --demo`), rebuilds the tables and figures from the release (`make demo-paper`),
    installs the views under [published/](published/) (`derive --demo`) and writes
    [RESULTS.md](RESULTS.md).
 

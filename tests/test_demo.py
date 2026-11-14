@@ -523,40 +523,70 @@ class Publication(unittest.TestCase):
             with self.assertRaisesRegex(pa.ArtifactError, "differ from the fetched campaigns"):
                 pa._verify_reconstruction_inputs(result, fetched, verified)
 
-    def test_the_main_graph_table_names_the_further_graph_that_completed_a_node(self):
+    def test_the_report_names_the_further_graphs_artifacts(self):
         report = module("report")
         with tempfile.TemporaryDirectory() as temporary:
             main, further = Path(temporary) / "w", Path(temporary) / "w2"
-            node = {"id": "budget.studies.arxiv", "tasks": [{}], "dependencies": []}
-            for work, status, options in ((main, "FAILED", {}), (further, "COMPLETE", {"only": ["campaign:budget"]})):
-                (work / "state" / node["id"]).mkdir(parents=True)
-                (work / "state" / node["id"] / "task-0.json").write_text(json.dumps({"status": status}))
-                (work / "plan.json").write_text(json.dumps({"nodes": [node], "options": options, "artifacts": {},
-                                                            "declared_choices": {"a": 1, "b": options.get("only")}}))
-            elsewhere = report.complete_elsewhere([main, further])
-            rows = report.graph_section(main, ["1"], True, main_choices={}, elsewhere=elsewhere)
-            text = report.graph_section(further, ["2"], False, main_choices={"a": 1, "b": None})[0]
-        self.assertEqual(rows[-1], "| budget.studies.arxiv | 0 | 0/1 | incomplete (FAILED); complete in the graph of "
-                                   "`campaign:budget` (below) |")
-        self.assertIn('differ from the main graph\'s in: {"b": ["campaign:budget"]}', text)
+            for work, options in ((main, {}), (further, {"only": ["campaign:budget", "records:budget_matched"]})):
+                work.mkdir()
+                (work / "plan.json").write_text(json.dumps({"nodes": [], "options": options, "artifacts": {}}))
+            text = report.graph_rows([main, further])[0]
+            alone = report.graph_rows([main])[0]
+        self.assertIn("further graphs, each planned for its artifacts alone in its own work directory: "
+                      "`campaign:budget`, `records:budget_matched`", text)
+        self.assertNotIn("further graphs", alone)
 
-    def test_the_report_counts_the_displays_built_from_the_release_and_lists_those_waiting(self):
+    def test_the_report_lists_the_displays_built_from_the_release_and_from_the_sources(self):
         report = module("report")
         with tempfile.TemporaryDirectory() as temporary:
             workspace = Path(temporary)
             (workspace / "reconstruction.json").write_text(json.dumps({
                 "displays": [{"id": "main:Table 1", "generator": "built"}, {"id": "main:Figure 2", "generator": "built"},
+                             {"id": "supplementary:Table S6c", "generator": "built"},
                              {"id": "main:Figure 3", "generator": "awaiting_inputs", "awaiting": ["campaign:confirmation"]}],
                 "outputs": [{"id": "display:main:Table 1", "display_ids": ["main:Table 1"], "input_kind": "repository_sources"},
-                            {"id": "display:main:Figure 2", "display_ids": ["main:Figure 2"], "input_kind": "synthetic_examples"}],
+                            {"id": "display:main:Figure 2", "display_ids": ["main:Figure 2"], "input_kind": "synthetic_examples"},
+                            {"id": "display:supplementary:Table S6c", "display_ids": ["supplementary:Table S6c"],
+                             "input_kind": "synthetic_examples"}],
                 "supplementary_build": {"status": "PASS", "outputs": [{}, {}]}}), encoding="utf-8")
-            rows = report.display_rows(workspace, {"values_exact": 3, "values_differ": 2, "values_missing": 1})
-            fallback = report.display_rows(None, {"complete": 1, "displays": 3})
-        self.assertTrue(rows[0].startswith("- Display generators: 2 of 3 built, 1 of them from the release and 1 from"))
-        self.assertIn("2 output(s), status PASS", rows[1])
-        self.assertIn("3 equal, 2 different, 1 missing", rows[2])
-        self.assertEqual(rows[-1], "- `main:Figure 3`: campaign:confirmation")
-        self.assertTrue(fallback[0].startswith("- Displays: 1 of 3 complete"))
+            rows = report.display_rows(workspace)
+            fallback = report.display_rows(None)
+        self.assertEqual(rows[:5], ["- From the release, each labelled as the CPU execution on public data:",
+                                    "  - Paper: Figure 2", "  - Supplementary: Table S6c",
+                                    "- From the repository's own sources (protocol and analytical displays):",
+                                    "  - Paper: Table 1"])
+        self.assertIn("- Supplementary builds from the release's record sets and campaign: PASS.", rows)
+        # a display that waits for an input is not listed among the built ones
+        self.assertFalse(any("Figure 3" in row for row in rows))
+        self.assertEqual(fallback, ["`make demo-paper` writes the complete reconstruction report to its workspace."])
+
+    def test_the_report_describes_the_runs_and_the_release_in_words(self):
+        report = module("report")
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            runs, graphs = root / "runs", root / "graphs"
+            for member in (runs / "arxiv", runs / "roman_empire" / "split_00", runs / "roman_empire" / "split_01",
+                           runs / "pascalvoc_sp", runs / "proteins"):
+                member.mkdir(parents=True)
+                (member / "config.json").write_text(json.dumps({"profile": "smoke"}))
+            graphs.mkdir()
+            for stem, kind in (("arxiv", "metis_parts"), ("pascalvoc_sp", "first_graphs"),
+                               ("proteins", "metis_parts_per_role")):
+                (graphs / f"{stem}_demo.json").write_text(json.dumps({"rule": {"kind": kind, "parts": 8}}))
+            rows = report.run_rows(runs, graphs)
+        self.assertEqual(rows[2:], [
+            "| ogbn-arxiv | deterministic subset: a METIS part of the official graph, with every induced edge |",
+            "| ogbn-proteins | deterministic subset: for each official role, the METIS part of the official graph "
+            "holding most of its nodes |",
+            "| Roman-empire | complete official graph, one run per official split |",
+            "| PascalVOC-SP | deterministic subset: the first graphs of each official split |"])
+        released = report.release_rows([{"id": "run:ogbn-arxiv"}, {"id": "records:input_gate"},
+                                         {"id": "campaign:budget"}, {"id": "environment:gpu"}])
+        self.assertEqual(released, ["- Lifecycle runs: `run:ogbn-arxiv`", "- Measurement-record sets: `records:input_gate`",
+                                    "- Campaigns: `campaign:budget`",
+                                    "- Environment capture of the CPU runner: `environment:gpu`"])
+        # the prose states no counts
+        self.assertFalse(any(ch.isdigit() for row in rows + released for ch in row.replace("split_", "")))
 
 
 if __name__ == "__main__":

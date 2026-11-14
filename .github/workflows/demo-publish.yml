@@ -90,10 +90,7 @@ jobs:
           for item in r.get("extra") or []:
               print(item["run"], item["artifact"], item["work"])
           EOF
-          graphs="--graph $WORK"; reports=""
-          for run in $(python -c "import json; r=json.load(open('demo/publish-request.json')); print(' '.join(str(x) for x in r.get('graph_runs') or [r['graph_run_id']]))"); do
-            reports="$reports --graph-run 0=$run"
-          done
+          graphs="--graph $WORK"
           index=0
           while read -r run artifact work; do
             [ -n "${run:-}" ] || continue
@@ -101,11 +98,10 @@ jobs:
             bash demo/artifact.sh "$artifact" "$DEMO_TEMP/extra-$index" "$run"
             tar -xzf "$DEMO_TEMP/extra-$index/collected.tar.gz" -C / && rm -rf "$DEMO_TEMP/extra-$index"
             python -B demo/merge_maps.py "$WORK/paper-artifacts.map.json" "$work/paper-artifacts.map.json"
-            graphs="$graphs --graph $work"; reports="$reports --graph-run $index=$run"
+            graphs="$graphs --graph $work"
           done < "$RUNNER_TEMP/extra.txt"
           echo "GRAPH_RUN=$graph" >> "$GITHUB_ENV"
           echo "REPORT_GRAPHS=$graphs" >> "$GITHUB_ENV"
-          echo "REPORT_RUNS=$reports" >> "$GITHUB_ENV"
       - name: Pack the CPU execution, one artifact at a time
         if: ${{ !fromJSON(steps.request.outputs.report_only) }}
         run: |
@@ -129,7 +125,7 @@ jobs:
           fi
           python -c "import json; json.dump(json.load(open('demo/publish-request.json')).get('notes') or {}, open('$DEMO/notes.json', 'w'))"
           python -B demo/report.py --status "$DEMO/paper.status.json" $REPORT_GRAPHS --runs "$DEMO/runs" \
-            --graphs "$DEMO/graphs" $REPORT_RUNS --pack-failures "$DEMO/pack-failures.json" --notes "$DEMO/notes.json" \
+            --graphs "$DEMO/graphs" --pack-failures "$DEMO/pack-failures.json" --notes "$DEMO/notes.json" \
             --workspace "$DEMO/paper" --output demo/RESULTS.md
           mkdir -p demo/published/graphs
           python -B -c 'import json, sys; sys.path.insert(0, "demo"); from data import SCOPE; from pathlib import Path

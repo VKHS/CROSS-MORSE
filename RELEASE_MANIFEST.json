@@ -73,10 +73,10 @@
       "sha256": "f12c02c5542ff3611bad3aeb45220a0f6baeb577667075701ca13c0159166c74"
     },
     {
-      "bytes": 9647,
+      "bytes": 9281,
       "executable": false,
       "path": ".github/workflows/demo-publish.yml",
-      "sha256": "14f4de09eca3d354d36a0edd78e56da0ec63bef72160638dce890b5e4e0a5add"
+      "sha256": "d747178722ea89429025e06c90b428bd66d3c20121ecbd625aceb12e3aaf2a1d"
     },
     {
       "bytes": 7249,
@@ -817,10 +817,10 @@
       "sha256": "ed5e531733ec966777472470f4b0870b2367601e0d95abe45e7c030cfea1056c"
     },
     {
-      "bytes": 7066,
+      "bytes": 7075,
       "executable": false,
       "path": "demo/README.md",
-      "sha256": "0d47f5f253e2ad9b9d282cf44ee0c6e1fb411f1407c2bcf486a8c9498cc2b0c3"
+      "sha256": "028d6f1ec6742042997f3cb5e2dda4cb635e8b88943a6403fd6defc99375e232"
     },
     {
       "bytes": 17137,
@@ -901,10 +901,10 @@
       "sha256": "f377b99790ec6ce90827f4427d73fb33eeea6504287f6cc02befd59225a5f5a9"
     },
     {
-      "bytes": 1980,
+      "bytes": 1757,
       "executable": false,
       "path": "demo/publish-request.json",
-      "sha256": "6aa4e09d899f65ea5d1f5a30a4baaa4cff1b0a7acf5864a64082e48c2ea66e3b"
+      "sha256": "d039f5713b1c843a983a27df084be1e712299194a3339f70f8599b72a505c433"
     },
     {
       "bytes": 22773,
@@ -2257,10 +2257,10 @@
       "sha256": "d08fe733d8c777bb73a8ce7b13465045bc9cc2110a7b28c9b3a3e2765a4044dd"
     },
     {
-      "bytes": 14583,
+      "bytes": 10959,
       "executable": false,
       "path": "demo/report.py",
-      "sha256": "4abbbd3f0883586bb0eae87e4fd53705c55fa78be6c72d9956432715167ce80b"
+      "sha256": "1e1942f3c6a07b1bb4b1314ae35f9090e50c2495db98a850f89f296428c9899c"
     },
     {
       "bytes": 10778,
@@ -8899,10 +8899,10 @@
       "sha256": "b32db82160ce6ea7ad4016e7335635144be3c88d48865024ce3a65886a75eac7"
     },
     {
-      "bytes": 34819,
+      "bytes": 36786,
       "executable": false,
       "path": "tests/test_demo.py",
-      "sha256": "a85f092dba9e738262dabc23f03713329fa2c1b9601a4c4a1d02b520793a5d36"
+      "sha256": "a6ab2f69958f5815336ecc7481935234dbccdb94b4e7dd02e71d6136d69f6230"
     },
     {
       "bytes": 23979,
@@ -9442,5 +9442,5 @@
   "hash_algorithm": "sha256",
   "release_profile": "public",
   "schema_version": "2.0",
-  "tree_sha256": "65f195998583ccfcdabef4a560f85e7efdf2f5970476d3ba67c87ac3b5269f12"
+  "tree_sha256": "15b09e6240b87c92a9bfac86bba9b0d0552b125174fe56617f25387fd7746023"
 }
