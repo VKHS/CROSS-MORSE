@@ -34,7 +34,7 @@ is not a successful full-manuscript reconstruction.
 git clone https://github.com/VKHS/CROSS-MORSE.git && cd CROSS-MORSE
 bash run_cross_morse.sh reproduce                     # the seven lifecycle runs on a Slurm GPU cluster
 bash hpc/produce_paper_outputs_arrhenius.sh <suite>   # the measured outputs of the experiments, one job graph
-make paper                                            # verify the measured outputs, rebuild all 90 displays, compare with the paper
+make paper                                            # verify the measured outputs, rebuild every display, compare with the paper
 ```
 
 The launcher runs the registered eight-stage lifecycle on all seven datasets, including
@@ -60,22 +60,18 @@ make statement-fulfilled       # the complete artifact tier, the reconstruction 
 ## Published CPU execution package
 
 The release [`demo-artifacts`](https://github.com/VKHS/CROSS-MORSE/releases/tag/demo-artifacts)
-(40 files, 10.85 GB) holds the published CPU execution outputs on public data: the
-seven lifecycle runs (Roman-empire on its complete official graph with its ten official
-splits; the other six datasets on deterministic subsets of their official data) with their
-checkpoints, predictions and propensity-logged trajectories, 22 measurement-record sets, the
-E3–E6 campaign and the environment capture of the runner. Reconstruction uses the
-documented CPU environment:
+holds the published CPU execution outputs on public data: the lifecycle runs (Roman-empire on
+its complete official graph with all its official splits; the other datasets on deterministic
+subsets of their official data) with their checkpoints, predictions and propensity-logged
+trajectories, the measurement-record sets, the E3–E6 campaign and the environment capture of
+the runner. Reconstruction uses the documented CPU environment:
 
 ```bash
 make demo-paper    # download and verify the release, rebuild the tables and figures from it
 ```
 
-The CPU runs use the pilot settings and, except Roman-empire, the data subsets, so their values
-differ from the printed ones, which are the measurements of the paper's full-scale GPU runs.
-[demo/RESULTS.md](demo/RESULTS.md) lists every display with
-what it lacks (for instance, the ogbn-arxiv subset run deploys no feedback rule with a positive
-gain over q_C), and [demo/README.md](demo/README.md) describes how the execution was produced.
+[demo/README.md](demo/README.md) describes how the execution was produced, and
+[demo/RESULTS.md](demo/RESULTS.md) what it contains.
 
 Existing experiment folders can be checked before publication:
 
@@ -132,22 +128,22 @@ review concern to its code, commands and the records a reproduction produces;
 the [reviewer FAQ](docs/REVIEWER_FAQ.md) answers the questions a reader of this
 repository is likely to ask, each with the file that holds the fact and the
 command that checks it. The [claim-to-evidence ledger](paper/CLAIMS.md) lists
-all 34 manuscript table groups with their builders.
+every manuscript table group with its builder.
 `make docker-review` provides the same entry point in a CPU container.
 
 ## Paper and supplementary results
 
 This repository supports the completed experimental study **CROSS-MORSE:
 Cross-Spectral Control of Message Passing in Frozen Graph Neural Networks**.
-The exact identities of the 16-page paper and 38-page supplement, the protocol
+The exact identities of the paper and its supplement, the protocol
 constants, registered numerical results and complete numbered-display inventory
 are recorded in `paper/`.
 
 - [Reported results](paper/RESULTS.md) presents the seven-dataset loss, official-metric
   and cost results, including the distinction between an evaluated arm and the
   policy returned by the registered confirmation rule.
-- [Complete paper support inventory](paper/PAPER_SUPPORT.md) maps all **90 numbered
-  tables and figures** to source pages, numerical registries, implementation and
+- [Complete paper support inventory](paper/PAPER_SUPPORT.md) maps **every numbered
+  table and figure** to source pages, numerical registries, implementation and
   reconstruction commands.
 - [Manuscript review](paper/MANUSCRIPT_REVIEW.md) records the contextual review that
   binds the registry to the PDFs.
@@ -168,7 +164,7 @@ make reconstruct RUNS_INDEX=/abs/runs/index.json RECORDS_INDEX=/abs/records/inde
 ```
 
 One workspace contains the supported tables and plots, machine-readable source
-data, input and software identities, an inventory of all 90 displays and hashes
+data, input and software identities, an inventory of every display and hashes
 for every output file. The report distinguishes full numerical tables, available
 columns and partial figure panels. Optional confirmation and budget campaigns
 add their validated supplementary analyses. See [Reconstruction](docs/RECONSTRUCTION.md)
@@ -211,9 +207,9 @@ make replay RUN_ROOT=../cm-work/peptides-smoke REPORT_ROOT=../cm-reports
 
 ## Run an experiment
 
-All seven dataset adapters and all 21 profiles are included. `smoke` uses
+Every dataset adapter and profile is included. `smoke` uses
 synthetic data, `pilot` uses official data at smaller training budgets, and `full`
-uses the registered full execution budget and explicit model widths. The seven
+uses the registered full execution budget and explicit model widths. The
 full-profile parameter totals agree with Supplementary Table S5 at its printed
 precision; the [parameter inventory](docs/DATASETS.md#model-parameter-inventory)
 records their architecture settings and counting scope.

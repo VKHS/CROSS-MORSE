@@ -157,10 +157,10 @@
       "sha256": "697959ad39254c4d12ac08a69c81111d1a362e66ba3ac6e3195753aa88a47705"
     },
     {
-      "bytes": 19170,
+      "bytes": 18788,
       "executable": false,
       "path": "README.md",
-      "sha256": "2b4ee5c8a59bcda7ed4a53f7648a40ad82368034b00e27736148fc99d512f6a8"
+      "sha256": "9ccf97f60fca097a597ff7affde36d5b634a1fa8942b496e3885305fc954a827"
     },
     {
       "bytes": 10205,
@@ -817,10 +817,10 @@
       "sha256": "ed5e531733ec966777472470f4b0870b2367601e0d95abe45e7c030cfea1056c"
     },
     {
-      "bytes": 11172,
+      "bytes": 7066,
       "executable": false,
       "path": "demo/README.md",
-      "sha256": "95046f24226ad40ad9ef5ad69457716b9796b8e787f68beaa04272d5d6ccea5f"
+      "sha256": "0d47f5f253e2ad9b9d282cf44ee0c6e1fb411f1407c2bcf486a8c9498cc2b0c3"
     },
     {
       "bytes": 17137,
@@ -9442,5 +9442,5 @@
   "hash_algorithm": "sha256",
   "release_profile": "public",
   "schema_version": "2.0",
-  "tree_sha256": "c59f318c5c6f059f1f1a723a3bb1faf7d0c3dcfa1cdc349e26c6786379b2f354"
+  "tree_sha256": "65f195998583ccfcdabef4a560f85e7efdf2f5970476d3ba67c87ac3b5269f12"
 }
