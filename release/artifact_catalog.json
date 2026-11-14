@@ -2771,9 +2771,9 @@
               "sha256": "fe8a7d26ff183c40dfcf08f6fb0c1f1580fb93e147642d72f05ebfb5f1e77736"
             },
             {
-              "bytes": 38316,
+              "bytes": 38682,
               "path": "paper/build/displays/framework.py",
-              "sha256": "aeb0376780ee7ee9fc69eff4b09b6529436b6f1f1c9311c2c4f3dac3252e0199"
+              "sha256": "32c6b83706ba24932106a1f14519668c852099a51a794e6d602570b2905f34ee"
             },
             {
               "bytes": 120840,

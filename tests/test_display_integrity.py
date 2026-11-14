@@ -99,6 +99,21 @@ class ComparisonIntegrity(unittest.TestCase):
                 fw.load_references(root)
 
 
+class FixtureDatasetLabels(unittest.TestCase):
+    """A set exported from fixture-planned runs names each dataset "<benchmark> (synthetic)"."""
+
+    rows = [{"dataset": "ogbn-arxiv (synthetic)", "quantity": "sketch_dim", "value": 0.0}]
+
+    def test_a_fixture_set_answers_for_its_benchmark(self):
+        view = fw.RecordSetView("sensor_parameters", None, {}, self.rows, synthetic=True)
+        self.assertEqual(view.require("sketch_dim", dataset="ogbn-arxiv"), 0.0)
+        self.assertEqual(view.require("sketch_dim", dataset="ogbn-arxiv (synthetic)"), 0.0)
+
+    def test_a_benchmark_set_never_reads_a_fixture_label(self):
+        view = fw.RecordSetView("sensor_parameters", None, {}, self.rows, synthetic=False)
+        self.assertIsNone(view.value("sketch_dim", dataset="ogbn-arxiv"))
+
+
 class JointFactorialIntegrity(unittest.TestCase):
     def setUp(self):
         from cm_experiments.factorial import cell_statistics

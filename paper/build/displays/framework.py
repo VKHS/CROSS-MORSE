@@ -138,10 +138,15 @@ class RecordSetView:
         for row in self.rows:
             if quantity is not None and row.get("quantity") != quantity:
                 continue
-            if any(str(row.get(k)) != str(v) for k, v in keys.items()):
+            if any(not self._matches(k, row.get(k), v) for k, v in keys.items()):
                 continue
             out.append(row)
         return out
+
+    def _matches(self, key: str, have, want) -> bool:
+        # a set exported from fixture-planned runs names each dataset "<benchmark> (synthetic)"
+        # (scripts/export_records.py run_identity); only such a set matches that label
+        return str(have) == str(want) or (self.synthetic and key == "dataset" and str(have) == f"{want} (synthetic)")
 
     def value(self, quantity: str, **keys) -> float | None:
         rows = self.select(quantity, **keys)

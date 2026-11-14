@@ -7465,10 +7465,10 @@
       "sha256": "fe8a7d26ff183c40dfcf08f6fb0c1f1580fb93e147642d72f05ebfb5f1e77736"
     },
     {
-      "bytes": 38316,
+      "bytes": 38682,
       "executable": false,
       "path": "paper/build/displays/framework.py",
-      "sha256": "aeb0376780ee7ee9fc69eff4b09b6529436b6f1f1c9311c2c4f3dac3252e0199"
+      "sha256": "32c6b83706ba24932106a1f14519668c852099a51a794e6d602570b2905f34ee"
     },
     {
       "bytes": 120840,
@@ -8050,7 +8050,7 @@
       "bytes": 116787,
       "executable": false,
       "path": "release/artifact_catalog.json",
-      "sha256": "17ca0d44ca38ce60922f8fec7f998163ebd949e7dc6d0fb59588b2fd52d5bb6b"
+      "sha256": "fce57254836f6761d7c43c9f16a33c6dea6537e7e985b248e95bdad54e8a3c6f"
     },
     {
       "bytes": 35593,
@@ -8911,10 +8911,10 @@
       "sha256": "27ed816afba2574132edfd65a6d7024256366cdaa90397e91a346e8b67952f42"
     },
     {
-      "bytes": 12168,
+      "bytes": 12959,
       "executable": false,
       "path": "tests/test_display_integrity.py",
-      "sha256": "66783df7701f50a59c49e3b134be420fa26efe5fd26f118b44e9bbf8c1633b85"
+      "sha256": "3012627664ae6f5ac07d24e69e1113ea6cf57a31f5886c9bd6a58d44dbbce02e"
     },
     {
       "bytes": 47720,
@@ -9442,5 +9442,5 @@
   "hash_algorithm": "sha256",
   "release_profile": "public",
   "schema_version": "2.0",
-  "tree_sha256": "5d618caaa1ff429e90adee966fb9df728549799ac8b8e27d1c5efe630aaedbdb"
+  "tree_sha256": "c59f318c5c6f059f1f1a723a3bb1faf7d0c3dcfa1cdc349e26c6786379b2f354"
 }
