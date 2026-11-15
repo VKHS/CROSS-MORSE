@@ -1,8 +1,8 @@
 {
   "files": {
     "RECONSTRUCTION_REPORT.md": {
-      "bytes": 45627,
-      "sha256": "070b1084c4b3320a8673b6de223630cb3f334d2ca5663f9d793ea285839e95f9"
+      "bytes": 45901,
+      "sha256": "2de71726624f39e37907290a325bd2de69ba9361539aedde391480026bf551dd"
     },
     "displays/compare/Fig6.csv": {
       "bytes": 164,
@@ -203,6 +203,10 @@
     "displays/compare/S6b.csv": {
       "bytes": 5657,
       "sha256": "9418cec5c0c55968eae49e23c9aede30e3951e79215c39879272065cef0fcc9a"
+    },
+    "displays/compare/S6c.csv": {
+      "bytes": 6504,
+      "sha256": "b395d61309af8280039aa2b3d6d03de09f532c5f3d056966bcefe7c760874c3d"
     },
     "displays/compare/S7.csv": {
       "bytes": 3861,
@@ -587,6 +591,10 @@
     "displays/data/S6b/executed_range.csv": {
       "bytes": 964,
       "sha256": "4f0661457b7bde6be3043b3249a75941bbb87394bde71ce8eef68b3391071696"
+    },
+    "displays/data/S6c/sensing_identity.csv": {
+      "bytes": 1030,
+      "sha256": "b456342d566206f49652b9706c5458d642a6f02729bced159e90d2026c40f43b"
     },
     "displays/data/S7/support_cells.csv": {
       "bytes": 1600,
@@ -1184,6 +1192,18 @@
       "bytes": 1137,
       "sha256": "7141a40d7ff3e8cb63af576ac7b10183829081e9cbd6639a9c33fa213acba778"
     },
+    "displays/tables/S6c.csv": {
+      "bytes": 569,
+      "sha256": "186f48bfc406e525596e0f0f3b32087c53cd5604dbd887903b6d5ece63cb80e2"
+    },
+    "displays/tables/S6c.md": {
+      "bytes": 1164,
+      "sha256": "e20e3761e92fb346034f4011a630f9c65fab87a16507b64a5851cdb8eccc4fe9"
+    },
+    "displays/tables/S6c.tex": {
+      "bytes": 1169,
+      "sha256": "6f0de0e0f3ea49ddb7eb077dd242e79eecf3d594aa71cf160e955b444dfe9ac8"
+    },
     "displays/tables/S7.csv": {
       "bytes": 569,
       "sha256": "9fb2d33e7599ba4e44d9d9f8d8512ac89a745aaf1a0279917c255f4c3e7c1c29"
@@ -1257,8 +1277,8 @@
       "sha256": "9499e468c1c1f29fcf6da85bbf4911208550ed204fd3a5fbfd46b750080a38c9"
     },
     "reconstruction.json": {
-      "bytes": 5598780,
-      "sha256": "16c5c0581ccc261113f3342c2b20370c331c6334945724aff48d66ccabcbc68e"
+      "bytes": 5600931,
+      "sha256": "749ed1cd45274d6e47af0dd1e3837b3515ef0b7e90f74ead5c93355344958229"
     },
     "records/INDEX.json": {
       "bytes": 501,
@@ -1750,7 +1770,7 @@
     },
     "supplement/BUILD.json": {
       "bytes": 5030592,
-      "sha256": "81faf9c9b0e51fe879b39a24b745bbd3c9f1cb56f622acbae1429790b835c635"
+      "sha256": "19c68b87dcc5dd998c69d8504d3dc7c4c3e2e661c70e17b1093c11cd9e8fe5e1"
     },
     "supplement/data/budget_audit_summary.json": {
       "bytes": 31791,

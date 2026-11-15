@@ -73,8 +73,8 @@
     "supplementary:Table S47",
     "supplementary:Table S48"
   ],
-  "values_exact": 1263,
-  "values_differ": 1202,
+  "values_exact": 1299,
+  "values_differ": 1226,
   "values_not_comparable": 10,
   "values_no_reference": 70,
   "values_missing": 248,
@@ -98,7 +98,6 @@
     "supplementary:Figure S17",
     "supplementary:Figure S18",
     "supplementary:Figure S20",
-    "supplementary:Table S6c",
     "supplementary:Table S12b",
     "supplementary:Table S12c",
     "supplementary:Table S14",

@@ -3,8 +3,8 @@
   "build_status": "SUPPORTED_OUTPUTS_BUILT",
   "cpu_execution": true,
   "display_generators": {
-    "awaiting_inputs": 34,
-    "built": 56,
+    "awaiting_inputs": 33,
+    "built": 57,
     "comparison_coverage_complete": false,
     "comparison_sources": [
       {
@@ -17,8 +17,8 @@
       }
     ],
     "comparison_with_printed_values": {
-      "differs": 1202,
-      "exact": 1263,
+      "differs": 1226,
+      "exact": 1299,
       "missing": 248,
       "no_reference": 70,
       "not_comparable": 10
@@ -42,7 +42,6 @@
       "supplementary:Figure S17",
       "supplementary:Figure S18",
       "supplementary:Figure S20",
-      "supplementary:Table S6c",
       "supplementary:Table S12b",
       "supplementary:Table S12c",
       "supplementary:Table S14",
@@ -1551,22 +1550,34 @@
     },
     {
       "available_support": "full_display_generator",
-      "awaiting": [
-        "sensor_parameters: sketch_dim {'dataset': 'ogbn-arxiv'} is not in the record set"
-      ],
-      "comparison": null,
-      "comparison_complete": false,
-      "comparison_coverage": {},
-      "content_complete": false,
+      "awaiting": [],
+      "comparison": {
+        "differs": 24,
+        "exact": 36,
+        "missing": 0,
+        "no_reference": 0,
+        "not_comparable": 0
+      },
+      "comparison_complete": true,
+      "comparison_coverage": {
+        "complete": true,
+        "covered_values": 54,
+        "expected_values": 54,
+        "missing_values": 0,
+        "scope": "Registered table numerical cells and reviewed display-specific targets; related-table checks alone do not certify a figure"
+      },
+      "content_complete": true,
       "coverage": [
-        "columns"
+        "columns",
+        "full_numerical_display"
       ],
       "evidence_scope": [],
       "full_numerical_display": false,
       "generated_outputs": [
-        "record:sensor_parameters"
+        "record:sensor_parameters",
+        "display:supplementary:Table S6c"
       ],
-      "generator": "awaiting_inputs",
+      "generator": "built",
       "id": "supplementary:Table S6c",
       "missing_content": [],
       "pages": [
@@ -6865,6 +6876,48 @@
     },
     {
       "comparison": {
+        "differs": 24,
+        "exact": 36,
+        "missing": 0,
+        "no_reference": 0,
+        "not_comparable": 0
+      },
+      "comparison_complete": true,
+      "comparison_coverage": {
+        "complete": true,
+        "covered_values": 54,
+        "expected_values": 54,
+        "missing_values": 0,
+        "scope": "Registered table numerical cells and reviewed display-specific targets; related-table checks alone do not certify a figure"
+      },
+      "content_complete": true,
+      "coverage": "full_numerical_display",
+      "display_ids": [
+        "supplementary:Table S6c"
+      ],
+      "evidence_scope": [],
+      "file_sha256": {
+        "displays/compare/S6c.csv": "b395d61309af8280039aa2b3d6d03de09f532c5f3d056966bcefe7c760874c3d",
+        "displays/data/S6c/sensing_identity.csv": "b456342d566206f49652b9706c5458d642a6f02729bced159e90d2026c40f43b",
+        "displays/tables/S6c.csv": "186f48bfc406e525596e0f0f3b32087c53cd5604dbd887903b6d5ece63cb80e2",
+        "displays/tables/S6c.md": "e20e3761e92fb346034f4011a630f9c65fab87a16507b64a5851cdb8eccc4fe9",
+        "displays/tables/S6c.tex": "6f0de0e0f3ea49ddb7eb077dd242e79eecf3d594aa71cf160e955b444dfe9ac8"
+      },
+      "files": [
+        "displays/tables/S6c.csv",
+        "displays/tables/S6c.md",
+        "displays/tables/S6c.tex",
+        "displays/data/S6c/sensing_identity.csv",
+        "displays/compare/S6c.csv"
+      ],
+      "id": "display:supplementary:Table S6c",
+      "input_kind": "synthetic_examples",
+      "missing_content": [],
+      "note": "Display rendered from declared inputs. Complete coverage requires every required cell and a reviewed comparison target; see displays/compare/<stem>.csv and the content/comparison metadata for missing values and scope.",
+      "scope": "measurement"
+    },
+    {
+      "comparison": {
         "differs": 42,
         "exact": 0,
         "missing": 0,
@@ -8740,7 +8793,7 @@
     "paper/build/displays/analytical.py": "856e1cf3c4dc1dedaf833a15208a6847a55443ffd1ee61ca17cfb52c05683172",
     "paper/build/displays/experiments.py": "ee2498ee037d11fc2f91c918ec19927f4c679916f426683492cea946d436e1c1",
     "paper/build/displays/factorial_data.py": "fe8a7d26ff183c40dfcf08f6fb0c1f1580fb93e147642d72f05ebfb5f1e77736",
-    "paper/build/displays/framework.py": "aeb0376780ee7ee9fc69eff4b09b6529436b6f1f1c9311c2c4f3dac3252e0199",
+    "paper/build/displays/framework.py": "32c6b83706ba24932106a1f14519668c852099a51a794e6d602570b2905f34ee",
     "paper/build/displays/main_paper.py": "7b0c3f4c0cf9717ae04aefd310c65a5558d46adef003b803a98880f50c0935ce",
     "paper/build/displays/protocol_tables.py": "39dea8b4bb0f29b233a08547c4dc4b9e92086b338df9fcb7e785794715ce8829",
     "paper/build/displays/records_campaigns.py": "a2bd720a527d6b1191a7c2caf993bf96d302c48d37a6de07f55fed0f3f2eea8e",
@@ -8791,7 +8844,7 @@
     "scripts/artifact_catalog.py": "466284c745924c94a554a061844725fc330fb39cf8982034f7fb914b24d18208",
     "scripts/artifact_inventory.py": "b2ee441371423bbd06dbd1fc5c0c06ff59a035d374d09e653153b92fab0f6244",
     "scripts/audit_s14_confirmation.py": "6a08a6c4e010c27efbc4b9af93e7479242a1cfb0cab94de1e99846bdffb01f21",
-    "scripts/availability.py": "24f0820cfdfa6b4b6cd322dbce1d91e5309631b8a6bbb4acb26738ed45a58381",
+    "scripts/availability.py": "33b7f26ef3d901f4a0791c5ff4ce2fc0ce2db82e7c5981c73273e698aad28ec2",
     "scripts/build_paper.py": "1f5a00611b469637879f1bb6240fb8ce316895aa2411fdda7a5d87a6eae9feed",
     "scripts/build_release.py": "5073c7ace3d4344b7657e52712937419b826a84d9dbd0dc14c52045b67212d25",
     "scripts/build_review_bundle.py": "5d897f42e6fba64adae37078c93909f6fe9b8a09a8f2770166edecb5286cd6ea",
@@ -8859,7 +8912,7 @@
     "scripts/run_upstream_baseline.py": "4b319fdd737566021a323eb23439d6497c6b8125c1e7a60cdd2ba0b632c88f0b",
     "scripts/scientific_evidence_audit.py": "9e709cc780fcfc68f504ba64eb08cd2e0536e9c8ba896bedf38ae82e7f970e24",
     "scripts/source_fingerprint.py": "d88ad8ea4e8974d3d0192f53602357eef4ae71a85f5deca0e90ccdc31e155d40",
-    "scripts/statement_check.py": "84b02943556ce903aa55efcd12ec564a45a812df52bf63c22a6d06490ed75154",
+    "scripts/statement_check.py": "c41367478384ae439c753da2c3a6f05e32ecb3ee064770028da8abb733556b1f",
     "scripts/statement_evidence.py": "89adb02d5d64c73f0377eec59b8235aba0ac63b703a0264ae9066c634f0357ab",
     "scripts/summarize_roman_splits.py": "18722c7d326e7785a2a5d7d69002876915f0be53ba5aa4f7f07714a7c798edc1",
     "scripts/validate_run_manifest.py": "104ad1db13d6311e9cb98855e1d827cd23024cd1df50fa9a9429720533d56c6b",
@@ -9232,9 +9285,9 @@
           "sha256": "fe8a7d26ff183c40dfcf08f6fb0c1f1580fb93e147642d72f05ebfb5f1e77736"
         },
         {
-          "bytes": 38316,
+          "bytes": 38682,
           "path": "paper/build/displays/framework.py",
-          "sha256": "aeb0376780ee7ee9fc69eff4b09b6529436b6f1f1c9311c2c4f3dac3252e0199"
+          "sha256": "32c6b83706ba24932106a1f14519668c852099a51a794e6d602570b2905f34ee"
         },
         {
           "bytes": 120840,
@@ -9303,7 +9356,7 @@
         }
       ],
       "scope": "Builder/replay implementation and pinned dependency contract; archived experiment analysis code remains in each full source inventory",
-      "sha256": "8cbfb8b87a8f4354faa7b9d200f8796d5363e66a256f8170688eedd5a9fd6558",
+      "sha256": "0f54d2d941b477026ab4a0c0f8be6a61aab813cb89f358020386f10dab7987da",
       "source": "/home/runner/work/CROSS-MORSE/CROSS-MORSE"
     },
     "inputs": [

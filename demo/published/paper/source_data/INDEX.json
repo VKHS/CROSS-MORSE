@@ -584,8 +584,8 @@
       "supplementary:Table S47",
       "supplementary:Table S48"
     ],
-    "values_exact": 1263,
-    "values_differ": 1202,
+    "values_exact": 1299,
+    "values_differ": 1226,
     "values_not_comparable": 10,
     "values_no_reference": 70,
     "values_missing": 248,
@@ -609,7 +609,6 @@
       "supplementary:Figure S17",
       "supplementary:Figure S18",
       "supplementary:Figure S20",
-      "supplementary:Table S6c",
       "supplementary:Table S12b",
       "supplementary:Table S12c",
       "supplementary:Table S14",
@@ -648,15 +647,15 @@
   "reports": {
     "reconstruction": {
       "path": "reports/reconstruction.json",
-      "sha256": "16c5c0581ccc261113f3342c2b20370c331c6334945724aff48d66ccabcbc68e"
+      "sha256": "749ed1cd45274d6e47af0dd1e3837b3515ef0b7e90f74ead5c93355344958229"
     },
     "workspace_files": {
       "path": "reports/FILES.json",
-      "sha256": "d2d6b97de35ca38bcf9f7ba0263f3ae599e664386f5e741501a5aaed476c4294"
+      "sha256": "25fe58ebdddd949fb9cca5d1bed77114440b2eca781e6c96b744038a97635daa"
     },
     "status": {
       "path": "reports/status.json",
-      "sha256": "30dc666571f0468c649dede25b66eea8cc0829e5218d5158ea6d14a12e048fe2"
+      "sha256": "2fccc0d11902d3bcb1e9b0aa10266e3dc0e8364f5fa6536e15d5e749664e82f2"
     }
   },
   "builder_sources": {
@@ -767,7 +766,7 @@
     "paper/build/displays/analytical.py": "856e1cf3c4dc1dedaf833a15208a6847a55443ffd1ee61ca17cfb52c05683172",
     "paper/build/displays/experiments.py": "ee2498ee037d11fc2f91c918ec19927f4c679916f426683492cea946d436e1c1",
     "paper/build/displays/factorial_data.py": "fe8a7d26ff183c40dfcf08f6fb0c1f1580fb93e147642d72f05ebfb5f1e77736",
-    "paper/build/displays/framework.py": "aeb0376780ee7ee9fc69eff4b09b6529436b6f1f1c9311c2c4f3dac3252e0199",
+    "paper/build/displays/framework.py": "32c6b83706ba24932106a1f14519668c852099a51a794e6d602570b2905f34ee",
     "paper/build/displays/main_paper.py": "7b0c3f4c0cf9717ae04aefd310c65a5558d46adef003b803a98880f50c0935ce",
     "paper/build/displays/protocol_tables.py": "39dea8b4bb0f29b233a08547c4dc4b9e92086b338df9fcb7e785794715ce8829",
     "paper/build/displays/records_campaigns.py": "a2bd720a527d6b1191a7c2caf993bf96d302c48d37a6de07f55fed0f3f2eea8e",
@@ -818,7 +817,7 @@
     "scripts/artifact_catalog.py": "466284c745924c94a554a061844725fc330fb39cf8982034f7fb914b24d18208",
     "scripts/artifact_inventory.py": "b2ee441371423bbd06dbd1fc5c0c06ff59a035d374d09e653153b92fab0f6244",
     "scripts/audit_s14_confirmation.py": "6a08a6c4e010c27efbc4b9af93e7479242a1cfb0cab94de1e99846bdffb01f21",
-    "scripts/availability.py": "24f0820cfdfa6b4b6cd322dbce1d91e5309631b8a6bbb4acb26738ed45a58381",
+    "scripts/availability.py": "33b7f26ef3d901f4a0791c5ff4ce2fc0ce2db82e7c5981c73273e698aad28ec2",
     "scripts/build_paper.py": "1f5a00611b469637879f1bb6240fb8ce316895aa2411fdda7a5d87a6eae9feed",
     "scripts/build_release.py": "5073c7ace3d4344b7657e52712937419b826a84d9dbd0dc14c52045b67212d25",
     "scripts/build_review_bundle.py": "5d897f42e6fba64adae37078c93909f6fe9b8a09a8f2770166edecb5286cd6ea",
@@ -886,7 +885,7 @@
     "scripts/run_upstream_baseline.py": "4b319fdd737566021a323eb23439d6497c6b8125c1e7a60cdd2ba0b632c88f0b",
     "scripts/scientific_evidence_audit.py": "9e709cc780fcfc68f504ba64eb08cd2e0536e9c8ba896bedf38ae82e7f970e24",
     "scripts/source_fingerprint.py": "d88ad8ea4e8974d3d0192f53602357eef4ae71a85f5deca0e90ccdc31e155d40",
-    "scripts/statement_check.py": "84b02943556ce903aa55efcd12ec564a45a812df52bf63c22a6d06490ed75154",
+    "scripts/statement_check.py": "c41367478384ae439c753da2c3a6f05e32ecb3ee064770028da8abb733556b1f",
     "scripts/statement_evidence.py": "89adb02d5d64c73f0377eec59b8235aba0ac63b703a0264ae9066c634f0357ab",
     "scripts/summarize_roman_splits.py": "18722c7d326e7785a2a5d7d69002876915f0be53ba5aa4f7f07714a7c798edc1",
     "scripts/validate_run_manifest.py": "104ad1db13d6311e9cb98855e1d827cd23024cd1df50fa9a9429720533d56c6b",
@@ -1001,7 +1000,7 @@
     "paper/build/displays/analytical.py": "856e1cf3c4dc1dedaf833a15208a6847a55443ffd1ee61ca17cfb52c05683172",
     "paper/build/displays/experiments.py": "ee2498ee037d11fc2f91c918ec19927f4c679916f426683492cea946d436e1c1",
     "paper/build/displays/factorial_data.py": "fe8a7d26ff183c40dfcf08f6fb0c1f1580fb93e147642d72f05ebfb5f1e77736",
-    "paper/build/displays/framework.py": "aeb0376780ee7ee9fc69eff4b09b6529436b6f1f1c9311c2c4f3dac3252e0199",
+    "paper/build/displays/framework.py": "32c6b83706ba24932106a1f14519668c852099a51a794e6d602570b2905f34ee",
     "paper/build/displays/main_paper.py": "7b0c3f4c0cf9717ae04aefd310c65a5558d46adef003b803a98880f50c0935ce",
     "paper/build/displays/protocol_tables.py": "39dea8b4bb0f29b233a08547c4dc4b9e92086b338df9fcb7e785794715ce8829",
     "paper/build/displays/records_campaigns.py": "a2bd720a527d6b1191a7c2caf993bf96d302c48d37a6de07f55fed0f3f2eea8e",
@@ -1052,7 +1051,7 @@
     "scripts/artifact_catalog.py": "466284c745924c94a554a061844725fc330fb39cf8982034f7fb914b24d18208",
     "scripts/artifact_inventory.py": "b2ee441371423bbd06dbd1fc5c0c06ff59a035d374d09e653153b92fab0f6244",
     "scripts/audit_s14_confirmation.py": "6a08a6c4e010c27efbc4b9af93e7479242a1cfb0cab94de1e99846bdffb01f21",
-    "scripts/availability.py": "24f0820cfdfa6b4b6cd322dbce1d91e5309631b8a6bbb4acb26738ed45a58381",
+    "scripts/availability.py": "33b7f26ef3d901f4a0791c5ff4ce2fc0ce2db82e7c5981c73273e698aad28ec2",
     "scripts/build_paper.py": "1f5a00611b469637879f1bb6240fb8ce316895aa2411fdda7a5d87a6eae9feed",
     "scripts/build_release.py": "5073c7ace3d4344b7657e52712937419b826a84d9dbd0dc14c52045b67212d25",
     "scripts/build_review_bundle.py": "5d897f42e6fba64adae37078c93909f6fe9b8a09a8f2770166edecb5286cd6ea",
@@ -1120,7 +1119,7 @@
     "scripts/run_upstream_baseline.py": "4b319fdd737566021a323eb23439d6497c6b8125c1e7a60cdd2ba0b632c88f0b",
     "scripts/scientific_evidence_audit.py": "9e709cc780fcfc68f504ba64eb08cd2e0536e9c8ba896bedf38ae82e7f970e24",
     "scripts/source_fingerprint.py": "d88ad8ea4e8974d3d0192f53602357eef4ae71a85f5deca0e90ccdc31e155d40",
-    "scripts/statement_check.py": "84b02943556ce903aa55efcd12ec564a45a812df52bf63c22a6d06490ed75154",
+    "scripts/statement_check.py": "c41367478384ae439c753da2c3a6f05e32ecb3ee064770028da8abb733556b1f",
     "scripts/statement_evidence.py": "89adb02d5d64c73f0377eec59b8235aba0ac63b703a0264ae9066c634f0357ab",
     "scripts/summarize_roman_splits.py": "18722c7d326e7785a2a5d7d69002876915f0be53ba5aa4f7f07714a7c798edc1",
     "scripts/validate_run_manifest.py": "104ad1db13d6311e9cb98855e1d827cd23024cd1df50fa9a9429720533d56c6b",
@@ -1178,6 +1177,7 @@
     "compare/S5d.csv": "ff66ceba8cbcc5853eb98b6f7c261b0d941c918c7d875dbfcceee8d6a89312b2",
     "compare/S6.csv": "25b4cb7c0bb6e9ef4d8c9bb8a6a97672021c0e3a45f2c058c31d63066a4b7e9b",
     "compare/S6b.csv": "9418cec5c0c55968eae49e23c9aede30e3951e79215c39879272065cef0fcc9a",
+    "compare/S6c.csv": "b395d61309af8280039aa2b3d6d03de09f532c5f3d056966bcefe7c760874c3d",
     "compare/S7.csv": "68488d0a11c85f8beb88b5a2ef67aeb34b046b2e5fa43fc4357c9d164c7af70a",
     "compare/S8.csv": "827047022a4b3ab34de81bb03f0f86bf991559741a33889e0f1425d40577dab1",
     "compare/S9.csv": "7881140cbde5885039bee010d053e92aa748c6976ecb000847405ea522f4a6da",
@@ -1274,15 +1274,16 @@
     "data/S5d/sensor.csv": "01f41e7e0ee6333bea4a2feb81b848ddc6aa0c183175ae6148fc3280f86421e8",
     "data/S6/action_registry.csv": "e094fee2ab1d4e4b5876f6ff587dc5d3682d17b0c9cf603a58538a1332a29902",
     "data/S6b/executed_range.csv": "4f0661457b7bde6be3043b3249a75941bbb87394bde71ce8eef68b3391071696",
+    "data/S6c/sensing_identity.csv": "b456342d566206f49652b9706c5458d642a6f02729bced159e90d2026c40f43b",
     "data/S7/support_cells.csv": "9d31fd07522ea81c62d251e4a1e227b712e22720e55e920fe9ce119f8b70c85d",
     "data/S8/coordinates.csv": "32f36be6e4e2bc096fb004cd42e86f48c6b88553779fbf76f956c7d9e1fe1d7c",
     "data/S8/schemas.csv": "9696fea46f59877b96a00bba88fe02f54d44e16ae45ec74bfd9d4a6ed41ada59",
     "data/S9/values.csv": "3cc4dd95dd99f3044832a38cddc4e469d569cf86313306127a6ab76ee6666e11",
     "data/T1/ledger.csv": "a8209942aff3a9c6e0270e26a63bea8393c74bf85029a17ff0ec858e7469bddd",
     "data/T2/ledger.csv": "de5f4fcf555e72cf5424f5416ae2c37dcf25bcb0b51cf504b3ae98766926e97c",
-    "reports/FILES.json": "d2d6b97de35ca38bcf9f7ba0263f3ae599e664386f5e741501a5aaed476c4294",
-    "reports/reconstruction.json": "16c5c0581ccc261113f3342c2b20370c331c6334945724aff48d66ccabcbc68e",
-    "reports/status.json": "30dc666571f0468c649dede25b66eea8cc0829e5218d5158ea6d14a12e048fe2",
+    "reports/FILES.json": "25fe58ebdddd949fb9cca5d1bed77114440b2eca781e6c96b744038a97635daa",
+    "reports/reconstruction.json": "749ed1cd45274d6e47af0dd1e3837b3515ef0b7e90f74ead5c93355344958229",
+    "reports/status.json": "2fccc0d11902d3bcb1e9b0aa10266e3dc0e8364f5fa6536e15d5e749664e82f2",
     "tables/S1.csv": "1566e91b00aefcfa4a23d77c62a66b54b170d0decf61e3bb0436ad15a3a3c3fb",
     "tables/S10.csv": "13081a9fb0bd3d18eb34ff15b176f6d9f0cd2997c6c18aadbd62cd39a0e895e2",
     "tables/S11.csv": "93631bb1f37321e70018622415efb4bc4068f66c1beb0e63be39297a12ec4b93",
@@ -1324,6 +1325,7 @@
     "tables/S5d.csv": "febc4c6989b434b90735308e1825eb94501f752d442ccea54f98b6758c87332e",
     "tables/S6.csv": "8739b1a070381d2122656ff571c59392d523f200c62e88055eb11bb4da5d9d02",
     "tables/S6b.csv": "6fa107e6efbd3597bb1e70ba725da0390ce904cc1cf352be646546af3f0169d4",
+    "tables/S6c.csv": "186f48bfc406e525596e0f0f3b32087c53cd5604dbd887903b6d5ece63cb80e2",
     "tables/S7.csv": "9fb2d33e7599ba4e44d9d9f8d8512ac89a745aaf1a0279917c255f4c3e7c1c29",
     "tables/S8.csv": "ff79b029b02547a76a17f6a8aa58b069eb6e4abf0d70dc1746e8771ce42a2e15",
     "tables/S9.csv": "9a3c7378c8811cee39f0db9921ec7ed0b705728e3d7bccb1d203656de657cf17",

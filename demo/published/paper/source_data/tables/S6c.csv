@@ -1,0 +1,7 @@
+Dataset,r,m (Table S23),8r/(1 + r),at Ps = 2,residual,admissible (k/d)/Ps,"executed sensor (k, Ps, f_res)"
+ogbn-arxiv,0.013,1.000,0.106,0.053,-0.106,0.000 (reduced sensor),"0, 1, 0"
+ogbn-proteins,0.583,0.584,2.946,1.473,-3.363,-0.141 (reduced sensor),"32, 4, 0"
+Roman-empire,0.004,0.679,0.030,0.015,-0.351,-10.650 (reduced sensor),"0, 1, 0"
+PascalVOC-SP,0.044,1.000,0.338,0.169,-0.338,0.000 (reduced sensor),"64, 2, 0"
+COCO-SP,0.044,1.000,0.338,0.169,-0.338,0.000 (reduced sensor),"0, 1, 0"
+Peptides-func,0.016,1.000,0.125,0.063,-0.125,0.000 (reduced sensor),"0, 1, 0"
