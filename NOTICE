@@ -1,7 +1,7 @@
 CROSS-MORSE: Cross-Spectral Control of Message Passing in Frozen Graph Neural Networks
 
-Copyright 2026 Abdolvahab Khalili Sadaghiani.
-Distributed under the BSD 3-Clause License reproduced in LICENSE.
+Copyright 2026 Abdolvahab Khalili Sadaghiani. All rights reserved.
+Available for peer review only, under the CROSS-MORSE Peer Review License in LICENSE.
 
 The CROSS-MORSE source-packaging and provenance utilities retain their attribution
 to Abdolvahab Khalili Sadaghiani. Frozen-model audits, ordered stage records,
@@ -11,7 +11,12 @@ utilities in cross_morse/provenance.py, scripts/ and release/.
 The scientific scope and artifact contents are documented in
 docs/METHOD.md and docs/RUN_ARCHIVES.md.
 
-The BSD 3-Clause license applies to the source code. Referenced manuscripts and
-research figures retain their authors' copyright; no separate document license
-is asserted by this repository. Manuscript and supplementary PDFs are not
-distributed in this source package.
+LICENSE applies to the source code, data, results, figures and documentation of
+this repository. Referenced manuscripts and research figures retain their
+authors' copyright. Manuscript and supplementary PDFs are not distributed in
+this source package.
+
+Versions published before 25 December 2026 were released under the BSD 3-Clause
+License. The headers of cross_morse/provenance.py, of its archived copies in
+examples/source_snapshots/ and of the release utilities in scripts/ still name it
+for that reason; they grant no rights in this version.

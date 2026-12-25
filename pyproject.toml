@@ -19,7 +19,7 @@ keywords = ["graph neural networks", "adaptive message passing", "cross-spectral
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
-  "License :: OSI Approved :: BSD License",
+  "License :: Other/Proprietary License",
   "Intended Audience :: Science/Research",
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]

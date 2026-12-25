@@ -310,6 +310,7 @@ For the next step, use the [HPC guide](docs/HPC.md),
 ## Citation and license
 
 Use [CITATION.cff](CITATION.cff) and identify the source commit used in an
-experiment. The accompanying manuscript is under review. Software is licensed
-under [BSD-3-Clause](LICENSE); manuscript and figure rights are described in
+experiment. The accompanying manuscript is under review. All rights are
+reserved: the code, data and files are available for its peer review only, under
+the terms in [LICENSE](LICENSE); manuscript and figure rights are described in
 [NOTICE](NOTICE). Contributions should follow [CONTRIBUTING.md](CONTRIBUTING.md).

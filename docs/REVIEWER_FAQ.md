@@ -304,7 +304,8 @@ Check: `make printed-statement-check`
 ## F. Repository hygiene, licence and citation
 
 **F1. Licence and citation?**
-BSD 3-Clause (`LICENSE`, `NOTICE`); citation metadata in `CITATION.cff` and
+All rights reserved; the repository is available for peer review only
+(`LICENSE`, `NOTICE`). Citation metadata is in `CITATION.cff` and
 `codemeta.json`.
 Check: `make audit`
 

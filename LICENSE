@@ -1,29 +1,42 @@
-BSD 3-Clause License
+CROSS-MORSE Peer Review License
 
-Copyright (c) 2026, Abdolvahab Khalili Sadaghiani
-All rights reserved.
+Copyright (c) 2026 Abdolvahab Khalili Sadaghiani
+All rights reserved, including database rights.
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
+1. Scope
 
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
+This license covers all material in this repository and in its GitHub releases:
+source code, configurations, data, results, model checkpoints, predictions,
+trajectories, tables, figures and documentation (the "Work").
 
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
+2. Permission for peer review
 
-3. Neither the name of the copyright holder nor the names of its
-   contributors may be used to endorse or promote products derived from
-   this software without specific prior written permission.
+The manuscript "CROSS-MORSE: Cross-Spectral Control of Message Passing in Frozen
+Graph Neural Networks" is under peer review. Its editors and reviewers may
+download the Work, run it, and adapt it where a test requires this, only to
+assess the manuscript. This permission ends when the peer review ends.
 
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+3. All other rights reserved
+
+No other permission is given. Without prior written permission from the
+copyright holder, nobody may copy, modify, publish, distribute, sublicense or
+sell the Work or any part of it, create derivative works from it, or use it to
+train machine-learning models. The public visibility of the Work on GitHub does
+not grant a license.
+
+4. Rights that stay unchanged
+
+This license does not limit rights granted by the GitHub Terms of Service or
+rights that apply by law without permission, such as quotation with a reference.
+Third-party datasets and software that the code downloads or uses are not part
+of the Work and remain under their own terms.
+
+5. No warranty
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE WORK OR ITS USE.
+
+Requests for permission: abdolvahab.khalili.sadaghiani@liu.se

@@ -112,7 +112,7 @@
       "bytes": 1457,
       "executable": false,
       "path": ".zenodo.json",
-      "sha256": "0bbec811d401ba8889abd127462c9c8fe045a7c400a9ff19be92b932e8c71ae5"
+      "sha256": "00b450b69ff59fba9a662ba657e95a3c171d8d867315cd8b1858f8f5c9d5501f"
     },
     {
       "bytes": 1011,
@@ -121,10 +121,10 @@
       "sha256": "001b2a32a7b98dfd814edce523744ac69608d9bf5aab8ef227fa3f40f26806b0"
     },
     {
-      "bytes": 2333,
+      "bytes": 2380,
       "executable": false,
       "path": "CITATION.cff",
-      "sha256": "169e215a4f4b1cee3d10f1fe435e3b9c26a872f9162b9735343d02a4764e96d5"
+      "sha256": "29370fc834874feb7c4fb33ae0427d0b3fce02513c98d7cb0054d81a649f04fc"
     },
     {
       "bytes": 1746,
@@ -139,10 +139,10 @@
       "sha256": "22eaf3de958abb9bd5246c6660a17c9c4cc8526aed03f46c85d2af663d1ad71a"
     },
     {
-      "bytes": 1537,
+      "bytes": 1803,
       "executable": false,
       "path": "LICENSE",
-      "sha256": "560aa1d50814f35adf6c8b86e2b8bd9ad0c7f3f17f1d532b4cdfa31f59bb390e"
+      "sha256": "62bb2a16106de977cf123116f159186389482cb0ecc1e6df5f9febbf8d016de1"
     },
     {
       "bytes": 44859,
@@ -151,16 +151,16 @@
       "sha256": "b6871c8f947260919f6c24fb242d9056f419cfdb05e7b1e9610a5ee34c34f384"
     },
     {
-      "bytes": 872,
+      "bytes": 1191,
       "executable": false,
       "path": "NOTICE",
-      "sha256": "697959ad39254c4d12ac08a69c81111d1a362e66ba3ac6e3195753aa88a47705"
+      "sha256": "684e417e3496aef699162c4433945cb237010caa635ce01d1cc10552b18fbd35"
     },
     {
-      "bytes": 18788,
+      "bytes": 18865,
       "executable": false,
       "path": "README.md",
-      "sha256": "9ccf97f60fca097a597ff7affde36d5b634a1fa8942b496e3885305fc954a827"
+      "sha256": "1fa87009c57a3d3f127afb0e4c1a8bfffb882cc960f997a7393e5eedda063517"
     },
     {
       "bytes": 10205,
@@ -529,10 +529,10 @@
       "sha256": "e030c22cdbee94743c95a0d05b3ac50be07308781d42a1aaf7086c14563810fe"
     },
     {
-      "bytes": 2398,
+      "bytes": 2413,
       "executable": false,
       "path": "codemeta.json",
-      "sha256": "aa427159d55db0fd3f87b01f41cc0c97a86d5e276e2993a2abe2efd834f4a3ec"
+      "sha256": "ce0f68a5b0949bf3be97a20d7deaa10faa6023d4923ab4e996d49e66793f9655"
     },
     {
       "bytes": 1568,
@@ -2413,10 +2413,10 @@
       "sha256": "5cd1033ce16033bfc59602085005c63286be4afebb37856557f5ea1da27577ca"
     },
     {
-      "bytes": 19686,
+      "bytes": 19746,
       "executable": false,
       "path": "docs/REVIEWER_FAQ.md",
-      "sha256": "82d242ed04bc1ffa649ed93722491ffe1d96ca8b4c85c1926f6495079e029203"
+      "sha256": "933dccd211f19cec841ac10ad9fb9cee096c1ff9f2d68ffbef1774b4cb39e518"
     },
     {
       "bytes": 8447,
@@ -8041,10 +8041,10 @@
       "sha256": "afbcc3811be594a1e8f2206b0d15ec91f3814530ae973f6c6ad55ddd5fabafc8"
     },
     {
-      "bytes": 1709,
+      "bytes": 1707,
       "executable": false,
       "path": "pyproject.toml",
-      "sha256": "9761126ef0ba3f2b49a829d10c27ac74d029c9abf1100895d8786a914da5131c"
+      "sha256": "b14f97da62dedff7a64b6ee8892769c0d11936af37592752275e654dc380bd82"
     },
     {
       "bytes": 13167,
@@ -9460,5 +9460,5 @@
   "hash_algorithm": "sha256",
   "release_profile": "public",
   "schema_version": "2.0",
-  "tree_sha256": "bfc03a607ae913e6aefe7c49e9cabb1469293caeb1a17018faf6f854eb26fa11"
+  "tree_sha256": "40553a27f0c9492da9784fbf0fb8ac05ed6f483de3b0e361ad44c1dd24ee7426"
 }

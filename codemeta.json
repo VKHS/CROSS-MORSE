@@ -5,7 +5,7 @@
   "description": "Reference implementation of CROSS-MORSE: inference-time control of message passing in frozen graph neural networks, with seven dataset adapters, a sealed eight-stage lifecycle, numerical replay, run-archive and measurement-record contracts, and evidence-backed table and figure builders.",
   "codeRepository": "https://github.com/VKHS/CROSS-MORSE",
   "issueTracker": "https://github.com/VKHS/CROSS-MORSE/issues",
-  "license": "https://spdx.org/licenses/BSD-3-Clause",
+  "license": "https://github.com/VKHS/CROSS-MORSE/blob/main/LICENSE",
   "programmingLanguage": [
     {
       "@type": "ComputerLanguage",

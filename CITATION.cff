@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, cite the CROSS-MORSE manuscript and this repository, naming the source commit and its runtime identity (make fingerprint) and the run record you used."
 title: "CROSS-MORSE: Cross-Spectral Control of Message Passing in Frozen Graph Neural Networks (reference implementation)"
 type: software
-license: BSD-3-Clause
+license-url: "https://github.com/VKHS/CROSS-MORSE/blob/main/LICENSE"
 repository-code: "https://github.com/VKHS/CROSS-MORSE"
 url: "https://github.com/VKHS/CROSS-MORSE"
 authors:
